@@ -5991,7 +5991,7 @@
   ];
 
   // PA-START — discount-ticket rules; re-verified quarterly by GitHub Action, safe to hand-edit
-  const PA_UPDATED = '2026-10-01';
+  const PA_UPDATED = '2027-01-01';
   const PA_VENUES = [
       {
           "id": "ensemble-arts",
@@ -6003,9 +6003,9 @@
           "deals": [
               {
                   "name": "Community Rush",
-                  "price": "$29–$46",
+                  "price": "$25–$46",
                   "who": "Open to anyone — no ID",
-                  "how": "Digital Community Rush begins online every Monday of each performance week (use code RUSH); or text RUSH to 522-522 for early access; or buy in person at the box office two hours before curtain (or at Kimmel: 5:30pm evenings / 11:30am matinees). Philadelphia Orchestra rush is $29; Broadway Series rush averages $46; Ensemble Arts Philly Presents rush averages $44. Children under 14 with an adult are $29.",
+                  "how": "Digital Community Rush begins online every Wednesday of each performance week (use code RUSH for Ensemble Arts Philly Presents, RUSHPHILORCH for Philadelphia Orchestra); or text RUSH to 522-522 for early access; or buy in person at the box office two hours before curtain (at Kimmel: 5:30pm evenings / 11:30am matinees). Philadelphia Orchestra rush is $25; Broadway Series rush averages $46; Ensemble Arts Philly Presents rush averages $44. Children under 14 with an adult are $25.",
                   "url": "https://www.ensembleartsphilly.org/tickets-and-events/ways-to-save/community-rush"
               },
               {
@@ -6073,14 +6073,21 @@
                   "url": "https://pennlivearts.org/events/westphillywelcome.php"
               },
               {
-                  "name": "Penn staff/faculty & alumni",
+                  "name": "Penn staff/faculty",
                   "price": "10% off",
-                  "who": "Current/retired Penn staff & faculty, or Penn alumni",
-                  "how": "Staff/faculty: 10% off up to 4 tickets. Alumni: 10% off up to 2 tickets. (A separate SEPTA Key discount also gives anyone 10% off up to 2 tickets.)",
-                  "url": "https://pennlivearts.org/visit/"
+                  "who": "Current/retired Penn staff & faculty",
+                  "how": "10% off up to 4 tickets. Code PENN online, by phone, or at box office.",
+                  "url": "https://pennlivearts.org/events/penn-connections.php"
+              },
+              {
+                  "name": "Penn alumni",
+                  "price": "10% off",
+                  "who": "Penn alumni",
+                  "how": "10% off up to 2 tickets.",
+                  "url": "https://pennlivearts.org/events/penn-connections.php"
               }
           ],
-          "note": "Corrected 2026-07-01: West Philly Rush renamed to West Philly Welcome with fixed price tier ($15–$25) instead of percentage discount; program now described as open the week before performances with zip code residency requirement explicitly stated."
+          "note": "Corrected 2027-01-01: Separated Penn staff/faculty discount (10% off up to 4 tickets) into its own entry; split alumni and SEPTA discounts into separate records for clarity. Staff/faculty confirmed at 10% via current official Penn Connections page."
       },
       {
           "id": "walnut",
@@ -6106,9 +6113,9 @@
               },
               {
                   "name": "Standby Tickets",
-                  "price": "$35",
+                  "price": "$75",
                   "who": "Anyone, when shows sell out",
-                  "how": "Limited number for select Mainstage sold-out performances. Purchase in pairs or singles at box office only (not online). Seated at curtain in available spots.",
+                  "how": "Limited number for select Mainstage sold-out performances. Seated at curtain in available spots; may not be seated together but theater will do best to keep groups together when possible.",
                   "url": "https://www.walnutstreettheatre.org/visit/standby.php"
               }
           ],
@@ -6133,7 +6140,7 @@
                   "name": "SEPTA Key",
                   "price": "$10 off",
                   "who": "Anyone w/ SEPTA Key",
-                  "how": "Discount applied at purchase; limit one order per card holder. By phone at 215.922.1122, at box office, or online (use code SEPTA).",
+                  "how": "$10 off Adult price ticket. By phone at 215.922.1122, at box office, or online (use code SEPTA). Limit one order per card holder.",
                   "url": "https://ardentheatre.org/tickets/discounts/"
               }
           ]
@@ -6151,7 +6158,7 @@
                   "price": "$20",
                   "who": "Anyone",
                   "how": "In person at the box office 1 hour before the performance begins, subject to availability. Call ahead to confirm.",
-                  "url": "https://wilmatheater.org/visit/box-office/"
+                  "url": "https://wilmatheater.org/box-office/"
               },
               {
                   "name": "Student",
@@ -6169,9 +6176,9 @@
               },
               {
                   "name": "Military / Veterans",
-                  "price": "Free / $25",
-                  "who": "Active military with ID / veterans",
-                  "how": "Active military: one free ticket per valid military ID. Veterans: $25 (identify as Blue Star Theater participant when contacting box office).",
+                  "price": "$25",
+                  "who": "Active military with ID / veterans (guests of military)",
+                  "how": "Active military: one free ticket per valid military ID. Veterans and guests: $25 (identify as Blue Star Theater participant when contacting box office).",
                   "url": "https://wilmatheater.org/box-office/"
               }
           ]
@@ -6206,13 +6213,6 @@
                   "price": "20% off",
                   "who": "Students w/ current ID",
                   "how": "Register online at the ticketing website; confirmation via email within 48 hours. Then login to purchase discounted tickets when available. Max 2 tickets per production.",
-                  "url": "https://www.1812productions.org/tickets-for-students-educators"
-              },
-              {
-                  "name": "Student Day Pass",
-                  "price": "$24",
-                  "who": "Students w/ current ID",
-                  "how": "Show student ID in person before checkout at front desk. Monday–Friday before 5pm only.",
                   "url": "https://www.1812productions.org/tickets-for-students-educators"
               },
               {
@@ -6302,17 +6302,24 @@
           "website": "https://www.peopleslight.org",
           "deals": [
               {
-                  "name": "Preview & Access Dates",
-                  "price": "$30–$35",
+                  "name": "Previews",
+                  "price": "$37",
                   "who": "Anyone",
-                  "how": "Preview tickets $35 (including fees), automatic discount. Access Dates $30, automatic discount — no code required.",
+                  "how": "Automatically discounted at checkout (including fees), no code required.",
+                  "url": "https://www.peopleslight.org/visit/ticket-discounts/"
+              },
+              {
+                  "name": "Community Curtain",
+                  "price": "$30",
+                  "who": "Anyone",
+                  "how": "Half-price tickets, automatic discount — no code required.",
                   "url": "https://www.peopleslight.org/visit/ticket-discounts/"
               },
               {
                   "name": "Student",
                   "price": "$15",
-                  "who": "Students with valid ID or student email",
-                  "how": "Redeem online with promo code STUDENT26, or call Box Office at 610.644.3500.",
+                  "who": "College students with valid ID or student email",
+                  "how": "Redeem online with promo code STUDENT27, or call Box Office at 610.644.3500.",
                   "url": "https://www.peopleslight.org/visit/ticket-discounts/"
               },
               {
@@ -6325,8 +6332,8 @@
               {
                   "name": "Industry",
                   "price": "$15",
-                  "who": "Theatre community members with proof of affiliation",
-                  "how": "Redeem online with promo code INDUSTRY26, or call Box Office at 610.644.3500. Provide ID and proof.",
+                  "who": "Theatre community members with physical or digital proof of affiliation",
+                  "how": "Redeem online or call Box Office at 610.644.3500. Provide proof of position/involvement.",
                   "url": "https://www.peopleslight.org/visit/ticket-discounts/"
               }
           ]
@@ -6341,9 +6348,9 @@
           "deals": [
               {
                   "name": "Students & 25-and-under",
-                  "price": "$15 or $5 off",
+                  "price": "$15 flat",
                   "who": "Students or anyone 25 & under",
-                  "how": "$15 flat for Curated shows; $5 off Independently Produced shows ($15+). Show valid ID at pickup.",
+                  "how": "$15 flat for most FringeArts-presented shows year-round. Show valid ID at pickup.",
                   "url": "https://fringearts.com/box-office/"
               },
               {
@@ -6367,7 +6374,7 @@
                   "name": "Student Circle",
                   "price": "$8 tickets",
                   "who": "Full-time undergraduate and graduate college/university students; High school students 14+",
-                  "how": "$30 season membership, then $8 (often Tuesday) concerts via code STUDENTS with student ID. Registration for 2026–27 season. Valid for select Philadelphia Orchestra concerts in Marian Anderson Hall.",
+                  "how": "$30 season membership, then $8 (generally Tuesdays) concerts via code STUDENTS with student ID. Registration for 2026–27 season. Valid for select Philadelphia Orchestra concerts in Marian Anderson Hall.",
                   "url": "https://www.ensembleartsphilly.org/tickets-and-events/ways-to-save/student-circle"
               },
               {
@@ -6406,7 +6413,7 @@
                   "name": "ACCESS Card",
                   "price": "$2",
                   "who": "Low-income households or households with disabilities",
-                  "how": "Present ACCESS Card and photo ID at Academy of Music or Kimmel Center box office or call 215.732.8400. Up to four tickets per person.",
+                  "how": "Present ACCESS Card and photo ID at box office or call 215.732.8400. Up to four tickets per person.",
                   "url": "https://www.operaphila.org/your-visit/tickets-packages/special-offers/"
               }
           ],
@@ -6421,17 +6428,17 @@
           "website": "https://philadelphiaballet.org",
           "deals": [
               {
-                  "name": "PBSTUDENT10",
+                  "name": "PBSTUDENT",
                   "price": "$10 ($29 for The Nutcracker)",
                   "who": "Students w/ ID",
-                  "how": "Code PBSTUDENT10 online starting 72 hours before a performance, or at the box office; pick up with valid student ID.",
+                  "how": "Code PBSTUDENT online starting 72 hours before a performance, or at the box office; pick up with valid student ID.",
                   "url": "https://philadelphiaballet.org/student-tickets/"
               },
               {
                   "name": "Student/Community Rush",
                   "price": "$10 student, $45 community",
                   "who": "Students & general public",
-                  "how": "Student rush: online 72h before (PBSTUDENT10), or box office 1h before curtain. Community rush: box office 1h before curtain, when available.",
+                  "how": "Student rush: online 72h before (PBSTUDENT), or box office 1h before curtain. Community rush: box office 1h before curtain, when available.",
                   "url": "https://philadelphiaballet.org/rush-tickets/"
               },
               {
@@ -6496,7 +6503,7 @@
                   "name": "Walk-up discount",
                   "price": "30–50% off",
                   "who": "Anyone — no ID",
-                  "how": "Tickets to shows within 72 hours across 30+ Greater Philadelphia venues. In person only, daily 10am–6pm (call 267-514-4758 to confirm). No online sales.",
+                  "how": "Tickets to shows within 72 hours across 30+ Greater Philadelphia venues. In person only, daily 10am–5pm (call 267-514-4758 to confirm). No online sales.",
                   "url": "https://www.phlvisitorcenter.com/tkts"
               }
           ]
@@ -6513,15 +6520,15 @@
                   "name": "Student recitals",
                   "price": "Free",
                   "who": "Anyone",
-                  "how": "100+ free student recitals during the school year (often Mon/Wed/Fri 7:30pm); free but advance registration required. Friday/graduation recitals are also livestreamed.",
+                  "how": "100+ free student recitals during the school year (mostly Mon/Wed/Fri 7:30pm); advance registration required. Many performances are also livestreamed.",
                   "url": "https://www.curtis.edu/curtis-performances/curtis-recital-series/"
               },
               {
                   "name": "Curtis Symphony student tickets",
                   "price": "$9",
                   "who": "K-12 & university students w/ ID",
-                  "how": "For ticketed Curtis Symphony Orchestra concerts at Marian Anderson Hall, via the Ensemble Arts Philly Box Office at 240 S. Broad Street.",
-                  "url": "https://www.curtis.edu/curtis-performances/curtis-subscriptions-and-discounts/discounts-and-community-partners/"
+                  "how": "For ticketed Curtis Symphony Orchestra concerts at Marian Anderson Hall at the Kimmel Center, reserve in advance via tickets@curtis.edu or 215-893-7902, or purchase with valid ID at Ensemble Arts Philly Box Office (Kimmel Center or 240 S. Broad St).",
+                  "url": "https://www.curtis.edu/curtis-performances/curtis-subscriptions-and-discounts/"
               }
           ]
       },
